@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Eventown.exists_family_32",
+    "Eventown.sylow_two_card",
+    "Eventown.sylow_not_extremal"
+  ],
+  "definition_names": [
+    "Eventown.EvenCycleIntersecting"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
