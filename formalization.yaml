@@ -29,7 +29,7 @@ sources:
       - "Alexander Wilms"
     type: "original-proof"
     location: "README.md of this repository (the family and the proof outline)"
-    relationship: "formalizes"
+    relationship: "other"
     note: >-
       The counterexample was found for this formalization, by an exact maximum-clique search in the
       Cayley graph of S₇ whose connection set is the permutations with an even cycle. We know of no
