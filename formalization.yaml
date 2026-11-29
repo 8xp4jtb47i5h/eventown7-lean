@@ -24,17 +24,30 @@ classification:
   msc2020: ["05D05", "20B30", "05E16"]
 
 sources:
+  - title: "An even-cycle-intersecting family of 32 permutations in S₇"
+    authors:
+      - "Alexander Wilms"
+    type: "original-proof"
+    location: "README.md of this repository (the family and the proof outline)"
+    relationship: "formalizes"
+    note: >-
+      The counterexample was found for this formalization, by an exact maximum-clique search in the
+      Cayley graph of S₇ whose connection set is the permutations with an even cycle. We know of no
+      earlier presentation of it.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
   - title: "An Eventown Result for Permutations"
     authors:
       - "Nathan Lindzey"
     id: "arXiv:2601.12613"
     type: "preprint"
     location: "https://arxiv.org/abs/2601.12613"
-    relationship: "formalizes"
+    relationship: "background"
     note: >-
       Source of the definition of even-cycle-intersecting families and of Conjecture con:main
       ("The Sylow 2-subgroups and their double-translates are the extremal even-cycle-intersecting
-      families of S_n for all n ≥ 2"). The Lean statements are our own.
+      families of S_n for all n ≥ 2"), which the counterexample refutes. The Lean statements are
+      our own.
     license: "CC-BY-4.0"
     author_endorsement: "not-contacted"
 
